@@ -1,0 +1,32 @@
+{
+  "title": "Bullied for Years. Here's the One Thing That Made It Stop.",
+  "status": "DRAFT v2 - waiting for the author's approval. Contains only facts the author told us.",
+  "voice_id": "",
+  "model_id": "eleven_multilingual_v2",
+  "sections": [
+    {"id": "01_hook", "mood": "tense",
+     "text": "From elementary school to middle school, I was teased, and sometimes hit. But in high school, I changed one thing. And it all stopped. I'm 35 years old now. Today I want to tell you why I became a target, and what I changed."},
+    {"id": "02_intro", "mood": "calm",
+     "text": "This video isn't about blaming anyone. I won't mention names or schools. And please remember one thing. The responsibility for bullying always belongs to the person who bullies."},
+    {"id": "03_elementary", "mood": "lonely",
+     "text": "I was a gentle kid. When someone picked on me, I would just say, \"Hey, why are you doing that?\" and let it go. I never reacted much. And that became a signal. A signal that nothing would happen if they picked on me. Slowly, it turned into bullying."},
+    {"id": "04_soup", "mood": "tense",
+     "text": "One day at lunch, a kid spat in my soup and walked away. Thinking about it now, it makes me furious. But back then, I felt strangely calm. It felt normal. That was the scariest part. I had already gotten used to it."},
+    {"id": "05_middle", "mood": "lonely",
+     "text": "The same kids moved up to middle school with me, and the same roles came with us. Sometimes I was hit in the face. Sometimes I was kicked in the leg. I wasn't a small kid. But I couldn't stand up to them. I was scared. Looking back, that fear felt much bigger than the real danger."},
+    {"id": "06_silence", "mood": "lonely",
+     "text": "My parents didn't know. My teachers didn't know. I couldn't tell them. I was afraid of what they would do to me if I did. So I kept it all inside, and suffered alone."},
+    {"id": "07_reasons", "mood": "calm",
+     "text": "Looking back, I see four reasons. One. When I didn't react, I became someone it was safe to pick on. Two. The same group moved up with me, so the roles stayed fixed. Three. I got used to it, until it didn't even feel strange. And four. My fear was bigger than reality. And none of this was my fault."},
+    {"id": "08_turn", "mood": "determined",
+     "text": "Then I started high school, and I made a decision: no more laughing it off. When someone messed with me, I said it clearly. \"I don't like this. Stop.\" And if that didn't work, I was ready to stand my ground. After that, the bullying was gone."},
+    {"id": "09_now", "mood": "warm",
+     "text": "I'm 35 now. I have a job, and I'm still close with the friends I made in high school. What I changed wasn't my personality. It was the signal. The signal that I don't accept being treated this way."},
+    {"id": "10_howto", "mood": "calm",
+     "text": "So here is what I would tell my younger self. First, say it once, clearly, in a calm voice. Don't smile it away. Second, you don't have to win an argument. A short sentence is enough. Third, tell one person you trust, and write down what happened and when. And if it's physical, or you feel unsafe, bring an adult in first. Don't handle it alone."},
+    {"id": "11_bystander", "mood": "warm",
+     "text": "And if you're the one watching someone get picked on, please don't laugh. One person who doesn't laugh can change the whole room."},
+    {"id": "12_outro", "mood": "warm",
+     "text": "I'm not telling you to fight. I'm not telling you to shout. I'm telling you that you deserve to be treated with respect. If you're going through this right now, it is not your fault. What was your experience? Tell me in the comments. I'm listening."}
+  ]
+}
